@@ -1,0 +1,7 @@
+{
+  "home_lat": null,
+  "home_lon": null,
+  "location_name": "Mein Standort",
+  "readsb_base": "http://127.0.0.1:8080",
+  "skystats_base": "http://127.0.0.1:5173"
+}
